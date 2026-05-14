@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Lemonada:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="master.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.20/dist/sweetalert2.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>اذكري الله واستعيني به</h2>
+      <h1>To Do List</h1>
+      <div class="task-container">
+        <div class="add-task">
+          <input type="text" placeholder="Enter Your Task" />
+          <button class="plus">+</button>
+        </div>
+        <div class="task-content"></div>
+      </div>
+      <div class="task-stats">
+        <div class="task-count"><span>0</span> Tasks</div>
+        <div class="completed-tasks"><span>0</span>completed Tasks</div>
+      </div>
+    </div>
+    <script src="./main.js"></script>
+  </body>
+</html>
