@@ -92,7 +92,7 @@ function addTask() {
       ) {
         let p = document.createElement("p");
         p.classList.add("p");
-        p.innerText = "This Task Already Added";
+        p.innerText = "This Task Already Exists";
         document.body.appendChild(p);
         setTimeout(() => {
           p.remove();
